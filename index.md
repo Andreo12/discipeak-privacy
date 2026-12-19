@@ -2,7 +2,7 @@
 
 Zadnje ažuriranje / Last updated: 2026-12-19
 Aplikacija / App: DisciPeak (`com.ganil.discipeak`)
-Kontakt / Contact: `<UPIŠI-SVOJ-KONTAKT-EMAIL>`
+Kontakt / Contact: ` glihaandreobusiness@gmail.com
 
 ---
 
