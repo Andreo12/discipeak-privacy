@@ -8,7 +8,7 @@ Kontakt / Contact: glihaandreobusiness@gmail.com
 
 ## Bosanski
 
-**Ukratko:** Treninzi, napredak i fotografije ostaju na tvom uređaju. Jedini podaci koji napuštaju uređaj su oni koje šalješ pri registraciji (e-mail adresa, ime i sedmični cilj), i to jednom, kao obavijest razvojnom timu.
+**Ukratko:** Aplikacija nam ne šalje nikakve podatke. Registracija (e-mail adresa, ime, sedmični cilj), treninzi, napredak i fotografije ostaju na tvom uređaju.
 
 ### Podaci koje aplikacija čuva (lokalno na uređaju)
 - Ime, "lični razlog" i e-mail adresa koje sam upišeš pri registraciji (lokalni profil).
@@ -19,24 +19,19 @@ Kontakt / Contact: glihaandreobusiness@gmail.com
 - Fotografije transformacije (početna fotografija i fotografije po nivoima) koje sam dodaš kamerom ili iz galerije. Čuvaju se u privatnoj memoriji aplikacije, aplikacija ih **nikad ne šalje** i privatne kopije **nisu dio sigurnosnih kopija**. Na Androidu 10+ slike snimljene kamerom spremaju se i u galeriju telefona (možeš isključiti u Postavkama); toj kopiji mogu pristupiti druge aplikacije i cloud backup, i ona ostaje nakon brisanja u aplikaciji.
 - Privremeni tehnički snimak aktivnog treninga (vremenske oznake sistemskog sata i `elapsedRealtime`, broj restartovanja uređaja) koji služi samo za provjeru da trening nije prekinut ili izmanipulisan.
 
-### Podaci koji se šalju pri registraciji
-Kad se registruješ, aplikacija **jednom** pošalje obavijest razvojnom timu DisciPeak: e-mail adresu, ime, sedmični cilj, jezik aplikacije, verziju aplikacije i vrijeme registracije.
-- Svrha: da tim zna da se pojavio novi korisnik (obavijest i evidencija registracija). Podaci se ne prodaju, ne koriste za oglase i ne dijele s trećim stranama.
-- Pravni osnov: tvoja saglasnost, koju daješ potvrdom na ekranu registracije.
-- Obrada: obavijest prima Google Apps Script web aplikacija vlasnika aplikacije; podaci se čuvaju u e-pošti i tabeli (Google Sheets) vlasnika, na Googleovim serverima.
-- Brisanje: pošalji zahtjev na kontakt adresu iznad i podatke o registraciji brišemo.
-- Treninzi, rank, fotografije i lični razlog se **ne šalju**.
+### Registracija
+Podaci koje upišeš pri registraciji čine lokalni profil. Ne šalju se razvojnom timu ni trećim stranama. Ako neka buduća verzija bude slala podatke, ova politika će biti izmijenjena prije toga.
 
 ### Dijeljenje
 Sliku o novom nivou dijeliš samo kad pritisneš „Podijeli“ i sam izabereš aplikaciju. Na toj slici nisu tvoje fotografije.
 
 ### Šta aplikacija NE radi
-- Nema lozinke ni korisničkog naloga na serveru: e-mail služi za registraciju i obavijest, ne za prijavu.
+- Nema lozinke ni korisničkog naloga na serveru: e-mail služi samo za lokalni profil, ne za prijavu.
 - Nema oglasa, analitike, praćenja ni biblioteka trećih strana koje šalju podatke.
 - Ne pristupa lokaciji, kontaktima, mikrofonu ni zdravstvenim podacima. Ne traži dozvolu `CAMERA`: fotografija se snima u sistemskoj aplikaciji kamere, a aplikacija dobije samo tu jednu sliku.
 
 ### Dozvole
-- `INTERNET`: samo za jednokratno slanje obavijesti o registraciji (vidi gore).
+- `INTERNET`: navedena je u aplikaciji, ali ova verzija preko nje ne šalje nikakve podatke.
 - `POST_NOTIFICATIONS`: prikaz notifikacije s odbrojavanjem i rezultatom treninga.
 - `FOREGROUND_SERVICE` / `FOREGROUND_SERVICE_SPECIAL_USE`: da tajmer treninga nastavi raditi kad zaključaš ekran ili pređeš u drugu aplikaciju.
 - `WAKE_LOCK`: da zvuk i vibracija na kraju treninga stignu na vrijeme.
@@ -46,7 +41,7 @@ Sliku o novom nivou dijeliš samo kad pritisneš „Podijeli“ i sam izabereš 
 Ako na uređaju imaš uključen Android Auto Backup, operativni sistem može kopirati lokalnu bazu aplikacije u tvoj Google nalog i vratiti je na novom uređaju. Fotografije transformacije su iz sigurnosne kopije isključene. Time upravlja Google i tvoje postavke uređaja, ne mi.
 
 ### Brisanje podataka
-Podatke na uređaju brišeš u aplikaciji (Postavke → Resetuj napredak briše treninge, rank i značke; fotografije brišeš pojedinačno u galeriji), u postavkama Androida (Aplikacije → DisciPeak → Pohrana → Obriši podatke) ili deinstalacijom aplikacije. Podatke o registraciji koje smo primili brišemo na zahtjev.
+Podatke na uređaju brišeš u aplikaciji (Postavke → Resetuj napredak briše treninge, rank i značke; fotografije brišeš pojedinačno u galeriji), u postavkama Androida (Aplikacije → DisciPeak → Pohrana → Obriši podatke) ili deinstalacijom aplikacije. Ako si nam ranije poslao podatke ili nam pišeš e-mailom, brišemo ih na zahtjev.
 
 ### Djeca
 Aplikacija nije namijenjena djeci mlađoj od 16 godina i ne prikuplja namjerno njihove podatke.
@@ -58,7 +53,7 @@ Ako se ova politika promijeni, nova verzija će biti objavljena na ovoj adresi u
 
 ## English
 
-**In short:** Workouts, progress and photos stay on your device. The only data that leaves the device is what you submit when registering (e-mail address, name and weekly goal), sent once as a notification to the development team.
+**In short:** The app sends us no data. Your registration (e-mail address, name, weekly goal), workouts, progress and photos stay on your device.
 
 ### Data stored (locally on the device)
 - The name, "personal reason" and e-mail address you type when registering (a local profile).
@@ -69,24 +64,19 @@ Ako se ova politika promijeni, nova verzija će biti objavljena na ovoj adresi u
 - Transformation photos (start photo and photos per rank) that you add with the camera or from your gallery. They are kept in the app's private storage, are **never uploaded** by the app, and the private copies are **excluded from backups**. On Android 10+, camera photos are also saved to your phone's gallery (you can turn this off in Settings); other apps and cloud backup may access that copy, and it remains after you delete the photo in the app.
 - A temporary technical snapshot of the running workout (system clock and `elapsedRealtime` timestamps, device boot count) used only to verify that the workout was not interrupted or tampered with.
 
-### Data sent when you register
-When you register, the app sends **one** notification to the DisciPeak team: your e-mail address, name, weekly goal, app language, app version and registration time.
-- Purpose: so the team knows a new user has registered (notification and registration record). The data is not sold, not used for advertising and not shared with third parties.
-- Legal basis: your consent, given by ticking the box on the registration screen.
-- Processing: the notification is received by the app owner's Google Apps Script web application; the data is kept in the owner's e-mail inbox and Google Sheet on Google's servers.
-- Deletion: send a request to the contact address above and we delete your registration data.
-- Workouts, rank, photos and your personal reason are **not** sent.
+### Registration
+What you type when registering forms a local profile. It is not sent to the developer or to third parties. If a future version sends data, this policy will be changed first.
 
 ### Sharing
 The level-up image is shared only when you tap "Share" and choose an app yourself. It does not contain your photos.
 
 ### What the app does NOT do
-- No password and no server-side user account: the e-mail is used for registration and notification, not for signing in.
+- No password and no server-side user account: the e-mail is only part of the local profile, not used for signing in.
 - No ads, analytics, tracking or third-party libraries that transmit data.
 - No access to location, contacts, microphone or health data. It does not request the `CAMERA` permission: photos are taken in the system camera app and the app only receives that single picture.
 
 ### Permissions
-- `INTERNET`: only for the one-time registration notification (see above).
+- `INTERNET`: declared by the app, but this version sends no data over it.
 - `POST_NOTIFICATIONS`: shows the countdown and result notifications.
 - `FOREGROUND_SERVICE` / `FOREGROUND_SERVICE_SPECIAL_USE`: keeps the workout timer running when the screen is locked or you switch apps.
 - `WAKE_LOCK`: makes sure the end-of-workout sound and vibration arrive on time.
@@ -96,7 +86,7 @@ The level-up image is shared only when you tap "Share" and choose an app yoursel
 If Android Auto Backup is enabled on your device, the operating system may copy the app's local database to your Google account and restore it on a new device. Transformation photos are excluded from backups. This is controlled by Google and your device settings, not by us.
 
 ### Deleting data
-On the device: in the app (Settings → Reset progress deletes workouts, rank and badges; delete photos one by one in the gallery), in Android settings (Apps → DisciPeak → Storage → Clear data), or by uninstalling the app. Registration data we received is deleted on request.
+On the device: in the app (Settings → Reset progress deletes workouts, rank and badges; delete photos one by one in the gallery), in Android settings (Apps → DisciPeak → Storage → Clear data), or by uninstalling the app. If you sent us data earlier or write to us by e-mail, we delete it on request.
 
 ### Children
 The app is not intended for children under 16 and does not knowingly collect their data.
